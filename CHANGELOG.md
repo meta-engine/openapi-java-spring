@@ -2,7 +2,15 @@
 
 See the [Maven Central version history](https://central.sonatype.com/artifact/eu.metaengine/metaengine-openapi-java-spring-maven-plugin/versions) for all published versions.
 
+## 1.0.1
+
+First functional release — **use 1.0.1 or later.**
+
+- **Fix:** the published plugin JAR now bundles the .NET runner. 1.0.0 shipped without it (a release-pipeline packaging defect) and fails immediately with `Runner bundle not found in plugin JAR`.
+
 ## 1.0.0
+
+> ⚠️ **Defective — do not use.** The published JAR is missing the bundled generator and cannot run; superseded by 1.0.1. Maven Central releases are immutable, so 1.0.0 cannot be removed.
 
 Initial release — generate Java Spring services and models from OpenAPI specifications.
 
