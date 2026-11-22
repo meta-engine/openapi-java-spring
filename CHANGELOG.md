@@ -2,6 +2,10 @@
 
 See the [Maven Central version history](https://central.sonatype.com/artifact/eu.metaengine/metaengine-openapi-java-spring-maven-plugin/versions) for all published versions.
 
+## 1.1.0
+
+- Generate Java Spring clients for HTTP QUERY operations in OpenAPI 3.2 specifications, including JSON request bodies.
+
 ## 1.0.1
 
 First functional release — **use 1.0.1 or later.**

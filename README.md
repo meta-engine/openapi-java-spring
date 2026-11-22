@@ -20,6 +20,7 @@ A Maven plugin that produces typed Spring `RestClient` service clients and model
 ## Features
 
 - ✅ **Spring RestClient** - Typed service clients with base-URL injection via a Spring property
+- ✅ **HTTP QUERY** - Generate clients for `QUERY` operations in OpenAPI 3.2, including JSON request bodies
 - ✅ **Authentication** - Bearer token, basic auth, and custom headers from environment variables
 - ✅ **Retries** - Exponential-backoff retries with a configurable max attempt count
 - ✅ **Timeouts** - Single timeout, or split connect / read timeouts
@@ -48,7 +49,7 @@ Add the plugin to your `pom.xml` and bind it to the `generate-sources` phase:
     <plugin>
       <groupId>eu.metaengine</groupId>
       <artifactId>metaengine-openapi-java-spring-maven-plugin</artifactId>
-      <version>1.0.0</version>
+      <version>1.1.0</version>
       <executions>
         <execution>
           <goals><goal>generate</goal></goals>
@@ -73,7 +74,7 @@ mvn generate-sources
 The plugin can also be run directly without a lifecycle binding:
 
 ```bash
-mvn eu.metaengine:metaengine-openapi-java-spring-maven-plugin:generate \
+mvn eu.metaengine:metaengine-openapi-java-spring-maven-plugin:1.1.0:generate \
   -Dmetaengine.inputSpec=src/main/resources/openapi.json \
   -Dmetaengine.packageName=com.example.api
 ```
