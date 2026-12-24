@@ -53,6 +53,14 @@ A Maven plugin that produces typed Spring `RestClient` service clients and model
 
 ---
 
+## Upgrading to 1.3.1
+
+Set `<optionsThreshold>4</optionsThreshold>` in the Maven plugin configuration to generate options for longer calls. Keep path arguments and request bodies positional. Put query and header values in the options object.
+
+This release bundles YamlDotNet 18.1.2. Regenerate your client using the updated plugin.
+
+[Release notes](CHANGELOG.md)
+
 ## Quick Start
 
 Add the plugin to your `pom.xml` and bind it to the `generate-sources` phase:
@@ -63,7 +71,7 @@ Add the plugin to your `pom.xml` and bind it to the `generate-sources` phase:
     <plugin>
       <groupId>eu.metaengine</groupId>
       <artifactId>metaengine-openapi-java-spring-maven-plugin</artifactId>
-      <version>1.1.0</version>
+      <version>1.3.1</version>
       <executions>
         <execution>
           <goals><goal>generate</goal></goals>
@@ -88,7 +96,7 @@ mvn generate-sources
 The plugin can also be run directly without a lifecycle binding:
 
 ```bash
-mvn eu.metaengine:metaengine-openapi-java-spring-maven-plugin:1.1.0:generate \
+mvn eu.metaengine:metaengine-openapi-java-spring-maven-plugin:1.3.1:generate \
   -Dmetaengine.inputSpec=src/main/resources/openapi.json \
   -Dmetaengine.packageName=com.example.api
 ```
